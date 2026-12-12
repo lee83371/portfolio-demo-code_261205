@@ -3,7 +3,11 @@
  * 제목·평점·장르 같은 화면 데이터는 바꾸지 않는다.
  */
 
+<<<<<<< HEAD
 const API_KEY = "0bc8bd2db453d7413d1c2844ec617b61";
+=======
+const API_KEY = "b53e546c54af30b0f3e13df2c7cc7136";
+>>>>>>> a2eab31a248fe13c9960d08e25b06fb3ff51bf9e
 const API_BASE = "https://api.themoviedb.org/3";
 const IMAGE_BASE = "https://image.tmdb.org/t/p";
 
